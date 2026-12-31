@@ -83,6 +83,9 @@
               id="themeToggleBtn"
               class="theme-toggle flex-shrink-0"
               title="Dark/Light mode"
+              role="button"
+              tabindex="0"
+              aria-label="Toggle dark mode"
             >
               <div class="theme-toggle-circle">
                 <i class="fas fa-sun text-yellow-500 block dark:hidden"></i>
@@ -429,7 +432,7 @@
               class="w-14 h-14 sm:w-16 sm:h-16 bg-gradient-to-br from-purple-100 to-violet-100 dark:from-purple-900/30 dark:to-violet-900/30 rounded-2xl flex items-center justify-center mx-auto mb-4"
             >
               <i
-                class="fas fa-shield-check text-purple-500 text-xl sm:text-2xl"
+                class="fas fa-shield-halved text-purple-500 text-xl sm:text-2xl"
               ></i>
             </div>
             <h3
@@ -666,9 +669,15 @@
                       >
                     </div>
                     <div class="flex justify-between gap-4">
-                      <span>Şanba - Yakşanba</span>
+                      <span>Şanba</span>
                       <span class="text-rose-500 font-semibold"
                         >11:00 - 00:00</span
+                      >
+                    </div>
+                    <div class="flex justify-between gap-4">
+                      <span>Yakşanba</span>
+                      <span class="text-rose-500 font-semibold"
+                        >11:00 - 22:00</span
                       >
                     </div>
                   </div>
