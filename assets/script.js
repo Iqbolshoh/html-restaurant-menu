@@ -80,8 +80,8 @@ window.addEventListener("scroll", () => {
 const menuItems = [
   {
     id: 1,
-    name: "Osh",
-    description: "An'anaviy o'zbek oshi, qo'y go'shti va za'faron bilan",
+    name: "Oş",
+    description: "An'anaviy özbek oşi, qöy göşti va za'faron bilan",
     price: 65000,
     oldPrice: 75000,
     image:
@@ -94,7 +94,7 @@ const menuItems = [
   {
     id: 2,
     name: "Manti",
-    description: "Bug'da pishirilgan qiyma go'shtli manti, qaymoq bilan",
+    description: "Buğda pişirilgan qiyma göştli manti, qaymoq bilan",
     price: 45000,
     image:
       "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop&q=80",
@@ -105,8 +105,8 @@ const menuItems = [
   },
   {
     id: 3,
-    name: "Sho'rva",
-    description: "Sabzavot va qo'y go'shtidan tayyorlangan boy sho'rva",
+    name: "Şörva",
+    description: "Sabzavot va qöy göştidan tayyorlangan boy şörva",
     price: 38000,
     image:
       "https://images.unsplash.com/photo-1594756202469-9ff9799b2e4e?w=400&h=300&fit=crop&q=80",
@@ -117,8 +117,8 @@ const menuItems = [
   },
   {
     id: 4,
-    name: "Lavash",
-    description: "Go'sht, pishloq, pomidor va maxsus sousli lavash",
+    name: "Lavaş",
+    description: "Göşt, pişloq, pomidor va maxsus sousli lavaş",
     price: 32000,
     oldPrice: 38000,
     image:
@@ -131,7 +131,7 @@ const menuItems = [
   {
     id: 5,
     name: "Gamburger",
-    description: "Angus mol go'shti, cheddar pishlog'i, yangi sabzavotlar",
+    description: "Angus mol göşti, çeddar pişloği, yangi sabzavotlar",
     price: 42000,
     image:
       "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop&q=80",
@@ -143,7 +143,7 @@ const menuItems = [
   {
     id: 6,
     name: "Pizza",
-    description: "Italyancha yupqa pizza, mozzarella va rayhon bilan",
+    description: "Italyança yupqa pizza, mozzarella va rayhon bilan",
     price: 58000,
     image:
       "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=300&fit=crop&q=80",
@@ -178,8 +178,8 @@ const menuItems = [
   },
   {
     id: 9,
-    name: "Choy",
-    description: "Tanlangan premium choy, asal va limon bilan",
+    name: "Çoy",
+    description: "Tanlangan premium çoy, asal va limon bilan",
     price: 12000,
     image:
       "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop&q=80",
@@ -191,7 +191,7 @@ const menuItems = [
   {
     id: 10,
     name: "Medovik",
-    description: "Yumshoq bol va qaymoqli qatlamli klassik desert",
+    description: "Yumşoq bol va qaymoqli qatlamli klassik desert",
     price: 35000,
     image:
       "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop&q=80",
@@ -202,8 +202,8 @@ const menuItems = [
   },
   {
     id: 11,
-    name: "Chizkeyk",
-    description: "Nyu-York uslubidagi qaymoqli chizkeyk, berry sousi",
+    name: "Çizkeyk",
+    description: "Nyu-York uslubidagi qaymoqli çizkeyk, berry sousi",
     price: 42000,
     oldPrice: 48000,
     image:
@@ -216,7 +216,7 @@ const menuItems = [
   {
     id: 12,
     name: "Dondurma",
-    description: "Italyancha gelato - vanil, shokolad va pistachio",
+    description: "Italyança gelato - vanil, şokolad va pistaçio",
     price: 22000,
     image:
       "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&h=300&fit=crop&q=80",
@@ -238,7 +238,7 @@ function displayMenu(items) {
     menuGrid.innerHTML = `
       <div class="empty-state">
         <i class="fas fa-utensils"></i>
-        <p>Bu kategoriyada hozircha taom yo'q</p>
+        <p>Bu kategoriyada hozirça taom yöq</p>
       </div>
     `;
     return;
@@ -250,7 +250,7 @@ function displayMenu(items) {
     card.innerHTML = `
       <div class="card-image">
         <img src="${item.image}" alt="${item.name}" loading="lazy" />
-        ${item.popular ? '<div class="popular-badge"><i class="fas fa-fire"></i> Mashhur</div>' : ""}
+        ${item.popular ? '<div class="popular-badge"><i class="fas fa-fire"></i> Maşhur</div>' : ""}
         ${item.isNew && !item.popular ? '<div class="new-badge"><i class="fas fa-sparkles"></i> Yangi</div>' : ""}
         ${item.oldPrice ? `<div class="discount-badge">-${Math.round((1 - item.price / item.oldPrice) * 100)}%</div>` : ""}
       </div>
@@ -263,11 +263,11 @@ function displayMenu(items) {
         <p class="card-desc">${item.description}</p>
         <div class="price-row">
           <span class="current-price">${item.price.toLocaleString()}</span>
-          <span class="currency">so'm</span>
+          <span class="currency">söm</span>
           ${item.oldPrice ? `<span class="old-price">${item.oldPrice.toLocaleString()}</span>` : ""}
         </div>
         <button class="add-cart-btn" onclick="addToCart('${item.name}', ${item.price})">
-          <i class="fas fa-shopping-bag"></i> Savatga qo'shish
+          <i class="fas fa-shopping-bag"></i> Savatga qöşiş
         </button>
       </div>
     `;
@@ -285,7 +285,7 @@ function addToCart(name, price) {
 
   const toast = document.getElementById("toast");
   const toastMessage = document.getElementById("toastMessage");
-  toastMessage.textContent = `${name} - ${price.toLocaleString()} so'm`;
+  toastMessage.textContent = `${name} - ${price.toLocaleString()} söm`;
   toast.classList.remove("hidden");
   requestAnimationFrame(() => {
     toast.classList.remove("translate-x-full");
