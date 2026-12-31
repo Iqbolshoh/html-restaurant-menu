@@ -86,7 +86,7 @@ const menuItems = [
     oldPrice: 75000,
     image:
       "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=400&h=300&fit=crop&q=80",
-    category: "milliy",
+    category: "national",
     rating: 4.9,
     popular: true,
     isNew: false,
@@ -98,7 +98,7 @@ const menuItems = [
     price: 45000,
     image:
       "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop&q=80",
-    category: "milliy",
+    category: "national",
     rating: 4.8,
     popular: true,
     isNew: false,
@@ -110,7 +110,7 @@ const menuItems = [
     price: 38000,
     image:
       "https://images.unsplash.com/photo-1594756202469-9ff9799b2e4e?w=400&h=300&fit=crop&q=80",
-    category: "milliy",
+    category: "national",
     rating: 4.7,
     popular: false,
     isNew: true,
@@ -159,7 +159,7 @@ const menuItems = [
     price: 18000,
     image:
       "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400&h=300&fit=crop&q=80",
-    category: "ichimliklar",
+    category: "drinks",
     rating: 4.4,
     popular: false,
     isNew: false,
@@ -171,7 +171,7 @@ const menuItems = [
     price: 25000,
     image:
       "https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=400&h=300&fit=crop&q=80",
-    category: "ichimliklar",
+    category: "drinks",
     rating: 4.7,
     popular: true,
     isNew: false,
@@ -183,7 +183,7 @@ const menuItems = [
     price: 12000,
     image:
       "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400&h=300&fit=crop&q=80",
-    category: "ichimliklar",
+    category: "drinks",
     rating: 4.3,
     popular: false,
     isNew: false,
@@ -195,7 +195,7 @@ const menuItems = [
     price: 35000,
     image:
       "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop&q=80",
-    category: "shirinliklar",
+    category: "desserts",
     rating: 4.8,
     popular: false,
     isNew: false,
@@ -208,7 +208,7 @@ const menuItems = [
     oldPrice: 48000,
     image:
       "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400&h=300&fit=crop&q=80",
-    category: "shirinliklar",
+    category: "desserts",
     rating: 4.9,
     popular: true,
     isNew: false,
@@ -220,7 +220,7 @@ const menuItems = [
     price: 22000,
     image:
       "https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=400&h=300&fit=crop&q=80",
-    category: "shirinliklar",
+    category: "desserts",
     rating: 4.6,
     popular: false,
     isNew: true,
