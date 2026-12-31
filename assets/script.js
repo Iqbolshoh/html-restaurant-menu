@@ -16,9 +16,14 @@ const savedTheme = localStorage.getItem("theme") || "light";
 document.documentElement.classList.remove("light", "dark");
 document.documentElement.classList.add(savedTheme);
 
-document
-  .getElementById("themeToggleBtn")
-  .addEventListener("click", toggleTheme);
+const themeToggleBtn = document.getElementById("themeToggleBtn");
+themeToggleBtn.addEventListener("click", toggleTheme);
+themeToggleBtn.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" || e.key === " ") {
+    e.preventDefault();
+    toggleTheme();
+  }
+});
 
 // ========== MOBILE MENU ==========
 const mobileMenuBtn = document.getElementById("mobileMenuBtn");
@@ -251,7 +256,7 @@ function displayMenu(items) {
       <div class="card-image">
         <img src="${item.image}" alt="${item.name}" loading="lazy" />
         ${item.popular ? '<div class="popular-badge"><i class="fas fa-fire"></i> Maşhur</div>' : ""}
-        ${item.isNew && !item.popular ? '<div class="new-badge"><i class="fas fa-sparkles"></i> Yangi</div>' : ""}
+        ${item.isNew && !item.popular ? '<div class="new-badge"><i class="fas fa-wand-magic-sparkles"></i> Yangi</div>' : ""}
         ${item.oldPrice ? `<div class="discount-badge">-${Math.round((1 - item.price / item.oldPrice) * 100)}%</div>` : ""}
       </div>
       <div class="card-body">
@@ -266,7 +271,7 @@ function displayMenu(items) {
           <span class="currency">söm</span>
           ${item.oldPrice ? `<span class="old-price">${item.oldPrice.toLocaleString()}</span>` : ""}
         </div>
-        <button class="add-cart-btn" onclick="addToCart('${item.name}', ${item.price})">
+        <button type="button" class="add-cart-btn" onclick="addToCart(${item.id})">
           <i class="fas fa-shopping-bag"></i> Savatga qöşiş
         </button>
       </div>
@@ -276,7 +281,13 @@ function displayMenu(items) {
 }
 
 // ========== ADD TO CART ==========
-function addToCart(name, price) {
+let toastHideTimer;
+let toastRemoveTimer;
+
+function addToCart(itemId) {
+  const item = menuItems.find((menuItem) => menuItem.id === itemId);
+  if (!item) return;
+
   cartCount++;
   const badge = document.getElementById("cartBadge");
   badge.textContent = cartCount;
@@ -285,14 +296,18 @@ function addToCart(name, price) {
 
   const toast = document.getElementById("toast");
   const toastMessage = document.getElementById("toastMessage");
-  toastMessage.textContent = `${name} - ${price.toLocaleString()} söm`;
+  toastMessage.textContent = `${item.name} - ${item.price.toLocaleString()} söm`;
+
+  // Restart the timers so a quick second click keeps the toast on screen.
+  clearTimeout(toastHideTimer);
+  clearTimeout(toastRemoveTimer);
   toast.classList.remove("hidden");
   requestAnimationFrame(() => {
     toast.classList.remove("translate-x-full");
   });
-  setTimeout(() => {
+  toastHideTimer = setTimeout(() => {
     toast.classList.add("translate-x-full");
-    setTimeout(() => toast.classList.add("hidden"), 400);
+    toastRemoveTimer = setTimeout(() => toast.classList.add("hidden"), 400);
   }, 2200);
 }
 
