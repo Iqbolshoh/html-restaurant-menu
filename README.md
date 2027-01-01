@@ -31,7 +31,7 @@ Plain **HTML, Tailwind CSS (CDN) and JavaScript**. No build step and no backend.
 - 📋 **12 dishes in 4 categories:** national dishes, fast food, drinks and desserts, plus an "all" view.
 - 🔎 **One-click category filter** that redraws the menu grid instantly.
 - 🏷️ **Badges on the cards:** popular 🔥, new ✨ and a discount percentage worked out from the old price.
-- ⭐ **Rating stars**, a short description and the price in so'm on every card.
+- ⭐ **Rating stars**, a short description and the price in söm on every card.
 - 🛍️ **Add to cart:** the bag counter in the navbar goes up and a toast shows the dish and its price.
 - 🎁 **Today's offers** section: quality, fast delivery and a guarantee.
 - 📍 **Contacts:** address with a landmark, two phone numbers, emails, opening hours and an embedded Google map.
